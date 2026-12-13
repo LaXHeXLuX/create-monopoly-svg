@@ -109,7 +109,7 @@ def run():
 		return
 	
 	if op not in arg_map:
-		print(f"Need argument in {", ".join(arg_map.keys())}")
+		print(f"Need argument in {', '.join(arg_map.keys())}")
 		return
 
 	
